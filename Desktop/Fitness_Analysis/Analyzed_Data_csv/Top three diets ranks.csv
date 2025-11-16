@@ -1,0 +1,10 @@
+Experience_Level,diet_type,avg_protein_kg,rank
+1.99,Balanced,1.53,1
+2.0,Balanced,1.5,1
+2.01,Paleo,1.51,1
+1.99,Low-Carb,1.51,2
+2.0,Vegetarian,1.48,2
+2.01,Keto,1.48,2
+1.99,Vegetarian,1.49,3
+2.0,Paleo,1.46,3
+2.01,Balanced,1.45,3

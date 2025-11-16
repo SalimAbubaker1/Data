@@ -1,0 +1,9 @@
+Gender,Workout_Type,n,avg_calories,min_cal,max_cal
+Male,HIIT,2495,1659.11,604.45,2876.51
+Female,HIIT,2479,1645.91,603.9,2890.82
+Female,Strength,2601,1362.78,485.1,2349.89
+Male,Strength,2470,1360.01,484.66,2346.27
+Female,Cardio,2418,1215.02,438.8,2087.18
+Male,Cardio,2505,1208.19,440.0,2092.01
+Male,Yoga,2502,897.39,323.99,1569.01
+Female,Yoga,2530,896.82,323.11,1554.59

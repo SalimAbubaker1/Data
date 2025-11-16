@@ -1,0 +1,5 @@
+metric,avg_val,std_val,min_val,max_val
+Age,38.85,12.11,18.0,59.67
+Weight_kg,73.9,21.17,39.18,130.77
+Calories_Burned,1280.11,502.23,323.11,2890.82
+BMI,24.92,6.7,12.04,50.23
